@@ -52,3 +52,5 @@ A few notes:
 - The first argument is the class you want to use, the second argument is the class you want to replace.
 - You can override any method (render, click, etc) you want to customize the component.
 - If you want to override functionality, you should check the existing component to see how it interacts with the variables and config.
+- If it extends Component, it can be extended and provided!
+- Things like watermark and notification can be directly extended and don't have to be provided as they are single.
