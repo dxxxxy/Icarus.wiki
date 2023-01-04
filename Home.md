@@ -2,6 +2,7 @@
 ### This is a very early-in-progress wiki!
 
 Pages:
+
 [Init](https://github.com/DxxxxY/Icarus/wiki/Init)
 
 [Config](https://github.com/DxxxxY/Icarus/wiki/Config)
