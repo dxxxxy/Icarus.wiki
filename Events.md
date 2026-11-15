@@ -1,1 +1,0 @@
-There is an event for every configurable UI component. The events merely act as a signal that something has been changing. This is in case you aren't using the variables in a loop or something and want to know when something has been changed.
