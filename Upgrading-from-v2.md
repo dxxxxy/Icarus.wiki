@@ -1,9 +1,9 @@
-Icarus 2 was a single Forge 1.8.9 library (`studio.dreamys:Icarus:2.x`). Icarus 3 has one artifact per version and loader. For 1.8.9 that's `studio.dreamys:icarus-forge-1.8.9:3.0.0`.
+Icarus 2 was a single Forge 1.8.9 library (`studio.dreamys:Icarus:2.x`). Icarus 3 has one artifact per version and loader. For 1.8.9 that's `studio.dreamys:icarus-forge-1.8.9:3.1.0`.
 
 | v2 | v3 |
 |---|---|
 | `Icarus.init(modid, window)` with a `Window` | `Icarus.create(modid, Themes.SKEET)`. The theme creates and places the window. |
-| `@IPage('v')` | `@IPage(icon = "rage")`, or `@IPage('v')`, which still works |
+| `@IPage('v')` | `@IPage(icon = "rage")`, a built-in icon, or `@IPage(icon = "/assets/yourmodid/icon.png")`, your own image. See [Icons](Pages-and-Settings#icons). |
 | `@IGroup(x = 47.5, y = 10)` | `@IGroup(column = 0, order = 0)`. The theme lays groups out. |
 | `org.lwjgl.input.Keyboard.KEY_6` | `Keys.KEY_6` (same codes) |
 | `NotificationManager.send(new Notification(...))` | `mod.toasts().send(...)` |

@@ -23,7 +23,7 @@ The themes draw text with system fonts. For the menus to look like the GIFs, the
 | fatality | Segoe UI Semibold, Segoe UI | Tahoma, DejaVu Sans, Arial |
 | fatality (numbers) | Bahnschrift | DIN, Segoe UI, Arial |
 
-Windows 10 and 11 ship all of them. On Linux and macOS, install them, or Icarus uses the first fallback it finds and the menus won't match exactly. The weapon and tab icons are bundled with Icarus.
+Windows 10 and 11 ship all of them. On Linux and macOS, install them, or Icarus uses the first fallback it finds and the menus won't match exactly. The built-in tab and weapon icons are images bundled with Icarus, and mods can use their own (see [Icons](Pages-and-Settings#icons)).
 
 ## Accent, scale and theme switching
 
@@ -54,7 +54,7 @@ Themes.register(new MyTheme());
 Icarus.create("yourmodid", Themes.byId("mytheme"));
 ```
 
-`Theme` has a `layoutX` and a `paintX` method for every widget and popup, plus methods for the window, groups, the watermark and toasts. Draw with `Canvas`, and keep fonts and images in the shared `FontAtlas`, so the whole menu stays one draw call. `SkeetStyleTheme` and `FatalityStyleTheme` are complete examples.
+`Theme` has a `layoutX` and a `paintX` method for every widget and popup, plus methods for the window, groups, the watermark and toasts. Draw with `Canvas`, and keep fonts and images in the shared `FontAtlas`, so the whole menu stays one draw call. `BaseTheme.image(icon)` turns a tab's or sub-tab's `Icon` into an image: either the mod's own PNG, or one of your theme's built-in icons from `/assets/icarus/<theme id>/<name>.png`. `SkeetStyleTheme` and `FatalityStyleTheme` are complete examples.
 
 ## Replacing a widget
 

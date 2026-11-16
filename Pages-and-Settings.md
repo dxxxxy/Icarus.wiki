@@ -44,18 +44,46 @@ public class Combat {
 
 | Annotation | On | Meaning |
 |---|---|---|
-| `@IPage(icon, value, order)` | top-level class | A tab. |
+| `@IPage(icon, order)` | top-level class | A tab. |
 | `@ISubPage(order, icon)` | class inside a page | A second row of tabs. A page has either sub-pages or groups, not both. |
 | `@IGroup(column, order, pinBottom, height)` | class inside a page or sub-page | A group box. |
 
 `@IPage` attributes:
 
 - `order` sorts the tabs.
-- `icon` names a theme icon. Skeet has `rage`, `antiaim`, `legit`, `visuals`, `misc`, `skins`, `players` and `config`; a page with the `config` icon also hosts skeet's config UI.
-- `value` is a character of the icon font, used if the theme has no icon with that name.
-- Fatality shows text tabs, so it ignores icons.
+- `icon` is the tab's icon. Skeet shows it; fatality shows text tabs, so it ignores icons. See [Icons](#icons).
 
-`@ISubPage`'s `icon` is a character of the weapon icon font. Both themes use it for their weapon rows.
+`@ISubPage`'s `icon` is the sub-tab's icon in the weapon rows of both themes.
+
+### Icons
+
+Every icon is an image. An `icon` is either a built-in icon of the theme, by name, or a PNG in your own mod, by absolute path:
+
+```java
+@IPage(icon = "rage")                               // built in
+@IPage(icon = "/assets/yourmodid/icons/radar.png")  // from your mod's resources
+
+@ISubPage(icon = "pistol")
+@ISubPage(icon = "/assets/yourmodid/icons/deagle.png")
+```
+
+Built-in icons:
+
+| Theme | Where | Names |
+|---|---|---|
+| skeet | tabs | `rage`, `antiaim`, `legit`, `visuals`, `misc`, `skins`, `players`, `config` |
+| skeet | sub-tabs | `pistol`, `smg`, `rifle`, `shotgun`, `machine_gun`, `sniper` |
+| fatality | sub-tabs | `auto`, `scout`, `awp`, `heavy_pistol`, `pistol`, `rifle` |
+
+A page with the `config` icon also hosts skeet's config UI.
+
+Your own PNGs are read from your mod's jar, whether Icarus is shaded into it or shipped beside it with Jar-in-Jar. Draw them white on a transparent background, since the theme tints them for idle, hovered and active. They're drawn at their pixel size at the theme's reference scale:
+
+- skeet tabs: about 40x40 pixels;
+- skeet sub-tabs: centred in a 90x44 cell;
+- fatality sub-tabs: the image is the whole slot, so include the padding; the built-in ones are 27 pixels high.
+
+A path that doesn't exist logs a warning and shows no icon. A sub-tab without an icon shows its label in skeet and an empty slot in fatality.
 
 The theme places the groups. The `@IGroup` attributes are only hints:
 
@@ -73,7 +101,7 @@ Groups whose content doesn't fit scroll.
 | `boolean` | checkbox |
 | `String` + `@DropdownOptions` | dropdown |
 | `String[]` + `@DropdownOptions` | multi-select dropdown |
-| `String` | text field (`@FieldOptions(maxLength)`, 64 by default) |
+| `String` | text field (`@FieldOptions(maxLength)`, 64 by default; Ctrl+V or Cmd+V pastes) |
 | `double`, `float`, `int`, `long` + `@SliderOptions` | slider |
 | `java.awt.Color` | colour picker (with alpha, plus copy and paste from the right-click menu) |
 | `ListModel` | list box (`new ListModel(items...)`; `.searchable(true)` adds a search box; `.height(h)`) |
