@@ -7,7 +7,7 @@ repositories {
 
 dependencies {
     // studio.dreamys:icarus-<loader>-<minecraft version>:<icarus version>
-    implementation "studio.dreamys:icarus-fabric-1.21.1:3.1.0"
+    implementation "studio.dreamys:icarus-fabric-1.21.1:3.1.1"
 }
 ```
 
@@ -82,6 +82,7 @@ IcarusMod mod = Icarus.create("yourmodid", Themes.FATALITY, IcarusOptions.builde
         .menuScale(1.25)                 // menu size on top of Minecraft's GUI scale
         .configUi(false)                 // a single auto-saved config, see Configs
         .themeSelector(false)            // players may switch themes by default
+        .recorderToggle(false)           // players may hide the menu from recorders by default
         .pagesPackage("com.example.mod.menu")); // only scan this package for @IPage
 ```
 

@@ -33,7 +33,7 @@ mod.setMenuScale(1.5);                         // on top of Minecraft's GUI scal
 mod.setTheme(Themes.FATALITY);
 ```
 
-Unless the mod turns it off with `IcarusOptions.themeSelector(false)`, players can switch themes from the config UI. Their choice is saved in `icarus.json`.
+Unless the mod turns it off with `IcarusOptions.themeSelector(false)`, players can switch themes from the config UI. Their choice is saved in `icarus.json`. The same place offers [Hide from recorders](Callbacks-and-HUD#hiding-from-recorders).
 
 A wiring the [Example Mod](Example-Mod) uses:
 

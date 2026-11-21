@@ -8,7 +8,7 @@ This wiki covers Icarus 3. For a short overview, the supported versions and the 
 2. [Pages and Settings](Pages-and-Settings): the annotations that build the menu, and how to read and change values.
 3. [Keybinds](Keybinds): bindable settings, keybind modes and `Keys`.
 4. [Configs](Configs): where settings are saved, the config UI, and auto-save.
-5. [Callbacks and HUD](Callbacks-and-HUD): `onChange`, key listeners, toasts, the watermark and custom HUD elements.
+5. [Callbacks and HUD](Callbacks-and-HUD): `onChange`, key listeners, toasts, the watermark, custom HUD elements, and hiding all of it from recorders.
 6. [Themes](Themes): the two built-in themes, their fonts, the accent and scale, and writing your own theme or widgets.
 7. [Example Mod](Example-Mod): the testmod and its dev-client switches.
 8. [Building](Building): building Icarus, the project layout, and releases.

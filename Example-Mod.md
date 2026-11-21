@@ -32,6 +32,7 @@ From a target's directory:
 |---|---|
 | `ICARUS_TEST_THEME=fatality` | Use the fatality theme and pages (skeet by default). |
 | `ICARUS_TEST_OPEN=1` | Open the menu on the title screen, with a test toast, so a version can be checked without a world. |
+| `ICARUS_TEST_HIDE=1` | Turn on "Hide from recorders". The setting is saved in the testmod's `icarus.json`. |
 
 ## Snapshots
 

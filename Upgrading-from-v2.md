@@ -1,4 +1,4 @@
-Icarus 2 was a single Forge 1.8.9 library (`studio.dreamys:Icarus:2.x`). Icarus 3 has one artifact per version and loader. For 1.8.9 that's `studio.dreamys:icarus-forge-1.8.9:3.1.0`.
+Icarus 2 was a single Forge 1.8.9 library (`studio.dreamys:Icarus:2.x`). Icarus 3 has one artifact per version and loader. For 1.8.9 that's `studio.dreamys:icarus-forge-1.8.9:3.1.1`.
 
 | v2 | v3 |
 |---|---|
